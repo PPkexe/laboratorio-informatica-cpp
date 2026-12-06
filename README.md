@@ -35,12 +35,15 @@ Mensajes de cada operación y la lista de equipos con código, marca, RAM, estad
 
 **Registro de equipos y menú**
 
-![Captura 1](capturas/captura1.png)
+<img width="1255" height="958" alt="captura1" src="https://github.com/user-attachments/assets/055a8e25-c0bf-46bc-9425-14aa3dcde742" />
+
 
 **Asignar un equipo y error al asignarlo de nuevo**
 
-![Captura 2](capturas/captura2.png)
+<img width="1688" height="990" alt="captura2" src="https://github.com/user-attachments/assets/7d894d26-df1a-4286-b2fc-359ff2f3ccec" />
+
 
 **Reporte de daño y lista final**
 
-![Captura 3](capturas/captura3.png)
+<img width="1212" height="924" alt="captura3" src="https://github.com/user-attachments/assets/eb9c4080-73e9-4cc6-a100-9fb9c835e485" />
+
